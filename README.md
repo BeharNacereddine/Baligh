@@ -83,4 +83,4 @@ Tables : `users`, `reports`, `report_images`, `report_votes`, `report_history`, 
 
 ## Auteur
 
-Behar Nacereddine(https://github.com/NacerEddine1) — Master 2 ISIL
+Behar Nacereddine(https://github.com/BeharNacereddine) — Master 2 ISIL
