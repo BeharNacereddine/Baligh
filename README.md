@@ -6,10 +6,6 @@ Plateforme web **multilingue (العربية / Français / English, avec afficha
 
 ## Aperçu
 
-<!-- Ajoutez vos captures d'écran dans le dossier /screenshots puis décommentez : -->
-<!-- ![Accueil](screenshots/home.png) -->
-<!-- ![Carte](screenshots/map.png) -->
-<!-- ![Tableau de bord admin](screenshots/dashboard.png) -->
 
 ## Fonctionnalités
 
